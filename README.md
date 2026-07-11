@@ -66,11 +66,6 @@ To run this project locally, follow these steps:
    npm run dev
 
 
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/skmUAHf8)
-# Final-Project
-OOP ფინალური პროექტი
-
-
 # 🚀 კაპიკი აკაპიკებულა (Kapiki akapikebula) - გაჯეტების ფასების აგრეგატორი
 
 **კაპიკი აკაპიკებულა** არის ვებ-პლატფორმა (ფასების აგრეგატორი), რომელიც მომხმარებელს საშუალებას აძლევს სხვადასხვა ონლაინ მაღაზიიდან შეკრებილი ელექტრონიკისა და გაჯეტების ფასები ერთ სივრცეში შეადაროს. სისტემა ავტომატურად ითვლის თითოეული პროდუქტის მინიმალურ და მაქსიმალურ ფასებს ბაზარზე და მომხმარებელს აჩვენებს საუკეთესო შემოთავაზებებს.
@@ -107,3 +102,12 @@ OOP ფინალური პროექტი
    spring.datasource.url=jdbc:postgresql://localhost:5123/kapiki_db
    spring.datasource.username=თქვენი_იუზერი
    spring.datasource.password=თქვენი_პაროლი
+   
+### 2.Run the Backend
+   mvn spring-boot:run
+   
+### 3. Run the Frontend (React + Vite)
+   npm install
+   
+   npm run dev
+   
